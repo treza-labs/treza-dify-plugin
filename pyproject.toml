@@ -1,6 +1,6 @@
 [project]
 name = "treza-dify-plugin"
-version = "0.0.1"
+version = "0.0.2"
 description = "Treza for Dify: generate AI pictures and videos and run Treza pipelines, with a price cap on every render."
 readme = "README.md"
 requires-python = ">=3.12"
